@@ -1,0 +1,6 @@
+{
+  "name": "AuraLoop",
+  "description": "Autonomous closed-loop conversational AI and Bayesian biometric experimentation engine for real-time autonomic regulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

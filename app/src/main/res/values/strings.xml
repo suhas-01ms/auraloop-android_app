@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">AuraLoop</string>
+    <string name="tab_live">Live</string>
+    <string name="tab_engine">Engine</string>
+    <string name="tab_chat">Chat</string>
+    <string name="tab_metrics">Metrics</string>
+    <string name="action_calibrate_baseline">Calibrate Baseline</string>
+    <string name="action_start_session">Start 60s Session</string>
+    <string name="action_complete_update">Complete &amp; Update Beliefs</string>
+    <string name="action_export_csv">Export convergence_log.csv</string>
+    <string name="action_accept_protocol">Accept Protocol</string>
+    <string name="action_pushback_alternative">Pushback: Try Alternative</string>
+    <string name="action_run_guided_demo">Run 2-Loop Guided Demo</string>
+</resources>
